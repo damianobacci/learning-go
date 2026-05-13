@@ -8,3 +8,5 @@ vet: fmt
 	go vet ./...
 build: vet
 	go build
+clean: build
+	go clean
